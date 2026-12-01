@@ -1,0 +1,19 @@
+# stable-game-experiment-cutover
+
+> A typed Python game backend example for stable flag assignment and moderation during a stack migration.
+
+## What this repository proves
+
+User outcome: A typed game request turns stable player bucketing and moderation into one testable decision.
+Use case: game-experiment-migration
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc"`
+
+Infrai capabilities used: flags.get_value, auth.user.get
+Runnable entry points: see README.md
+Verification sources: `tests/test_game_rollout.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
